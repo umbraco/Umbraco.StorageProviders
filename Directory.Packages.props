@@ -9,13 +9,13 @@
     <GlobalPackageReference Include="Umbraco.JsonSchema.Extensions" Version="0.6.0" />
   </ItemGroup>
   <PropertyGroup>
-    <UmbracoCmsPackageVersion>[19.0.0-rc2, 20)</UmbracoCmsPackageVersion>
+    <UmbracoCmsPackageVersion>[19.0.0, 20)</UmbracoCmsPackageVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Azure.Storage.Blobs" Version="12.30.2" />
     <PackageVersion Include="Microsoft.Extensions.Caching.Hybrid" Version="11.0.1" />
     <PackageVersion Include="SixLabors.ImageSharp.Web.Providers.Azure" Version="4.0.2" />
-    <PackageVersion Include="System.IO.Hashing" Version="11.0.0" />
+    <PackageVersion Include="System.IO.Hashing" Version="11.0.1" />
     <PackageVersion Include="Umbraco.Cms.Imaging.ImageSharp" Version="$(UmbracoCmsPackageVersion)" />
     <PackageVersion Include="Umbraco.Cms.Web.Common" Version="$(UmbracoCmsPackageVersion)" />
   </ItemGroup>
